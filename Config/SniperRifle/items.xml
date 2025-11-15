@@ -1,0 +1,135 @@
+<configs>
+  <append xpath="/items">
+    <item name="gunRifleT3SniperRifle">
+      <property name="Tags" value="TigrJunk,FNK,LaserIncluded,FlashlightIncluded,ForeGripExcluded,bayonetAK,2xscopeExcluded,4xscopeUniqueMount,drumMagazine,weapon,ranged,holdBreathAiming,reloadPenalty,gun,barrelAttachments,sideAttachments,smallTopAttachments,mediumTopAttachments,largeTopAttachments,stock,magazine,firingMode,bottomAttachments,attPerception,perkDeadEye,attachmentsIncluded,canHaveCosmetic,rifleSkill"/>
+      <property name="DisplayType" value="rangedGun"/>
+      <property name="ItemClassModules" value="MultiItem,KFCommonUtilityLib"/>
+      <property name="BoundItemName" value="meleeWpnStockBash"/>
+      <property name="HoldType" value="77"/>
+      <property name="Meshfile" value="#@modfolder:Resources/VanillaUpdetail.unity3d?TigrJunk.Prefab"/>
+      <property name="DropMeshfile" value="#@modfolder:Resources/VanillaUpdetail.unity3d?TigrJunkDrop.Prefab"/>
+      <property name="Material" value="MRifleParts"/>
+      <property name="TintColor" value="126, 135, 145"/>
+      <property name="Weight" value="7"/>
+      <property name="ScrapTimeOverride" value="10.0"/>
+      <property name="RepairTools" value="resourceRepairKit"/>
+      <property name="DegradationBreaksAfter" value="false"/>
+      <property name="SoundJammed" value="weapon_jam"/>
+      <property name="Attachments" value="meleeToolFlashlight02"/>
+      <property name="CrosshairOnAim" value="false"/>
+      <!-- aimTest -->
+      <property name="CrosshairUpAfterShot" value="true"/>
+      <!-- aimTest -->
+      <property name="Sound_Sight_In" value="rifle_sight_in"/>
+      <property name="Sound_Sight_Out" value="rifle_sight_out"/>
+      <property name="LightSource" value="lightSource"/>
+      <!-- Start: Needed for the attachment flashlight -->
+      <property name="ActivateObject" value="Attachments/flashlight/lightSource"/>
+      <property name="AttachmentFlashlight" value="meleeToolFlashlight02"/>
+      <!-- End: Needed for the attachment flashlight -->
+      <property name="Group" value="Ammo/Weapons,Ranged Weapons"/>
+      <property name="RepairExpMultiplier" value="10.8"/>
+      <property name="LightValue" value=".45"/>
+      <property name="EconomicValue" value="5000"/>
+      <property name="TraderStageTemplate" value="baseTier3"/>
+      <!-- gunRifleT3SniperRifle -->
+      <property name="UnlockedBy" value="craftingRifles"/>
+      <!-- gunRifleT3SniperRifleSchematic, -->
+      <property name="ShowQuality" value="true"/>
+      <property name="SoundUnholster" value="weapon_unholster"/>
+      <property name="SoundHolster" value="weapon_holster"/>
+      <property name="SoundPickup" value="rifle_polymer_grab"/>
+      <property name="SoundPlace" value="rifle_polymer_place"/>
+
+      <property class="Action0">
+        <property name="Class" value="Ranged"/>
+        <property name="ItemActionModules" value="InterruptReload,KFCommonUtilityLib;Inspectable,KFCommonUtilityLib;AnimationLocked,KFCommonUtilityLib;InvariableRPM,KFCommonUtilityLib;DynamicMuzzleFlash,KFCommonUtilityLib;FireModeSelector,KFCommonUtilityLib"/>
+        <property name="BarrelOffset" value="0,.0484,.7739"/>
+        <property name="FireMode0.BurstCount" value="1"/>
+        <property name="FireMode0.IsFullAuto" value="false"/>
+        <property name="FireMode0.ModeName" value="ttFiringModeSemiAuto"/>
+        <property name="FireMode1.BurstCount" value="1"/>
+        <property name="FireMode1.IsFullAuto" value="false"/>
+        <property name="FireMode1.ModeName" value="ttFiringModeSemiAuto"/>
+        <property name="FireModeSwitchingSound" value="SelectorSwitching"/>
+        <property name="Delay" value=".5"/>
+        <!-- obsolete if rounds per minute exists -->
+        <property name="Magazine_items" value="ammo762mmBulletBall,ammo762mmBulletHP,ammo762mmBulletAP"/>
+        <property name="Reload_time" value="2.5"/>
+        <property name="Sound_start" value="FNK_SVD_fire"/>
+        <property name="Sound_loop" value="FNK_SVD_fire"/>
+        <property name="Sound_repeat" value=""/>
+        <property name="Sound_end" value=""/>
+        <property name="Sound_empty" value="dryfire"/>
+        <property name="AutoReload" value="false"/>
+        <property name="Particles_muzzle_fire" value="#@modfolder:Resources/VanillaUpdetail.unity3d?LargeCaliberRifle.Prefab"/>
+        <property name="Particles_muzzle_fire_fpv" value="#@modfolder:Resources/VanillaUpdetail.unity3d?LargeCaliberRifle.Prefab"/>
+        <property name="triggerEffectTriggerPullDualsense" value="RifleTrigger"/>
+        <property name="triggerEffectTriggerPullXbox" value="PistolTrigger"/>
+        <property name="triggerEffectTriggerShootDualsense" value="RifleShoot"/>
+        <property name="triggerEffectTriggerShootXbox" value="PistolShoot"/>
+      </property>
+      <property class="Action1">
+        <property name="Class" value="Zoom"/>
+        <property name="ItemActionModules" value="DynamicSensitivity,KFCommonUtilityLib;VariableZoom,KFCommonUtilityLib;ProceduralAiming,KFCommonUtilityLib"/>
+        <property name="Zoom_max_out" value="55"/>
+        <property name="Zoom_max_in" value="55"/>
+        <property name="triggerEffectTriggerPullDualsense" value="PistolZoom"/>
+      </property>
+      <effect_group name="gunRifleT3SniperRifle">
+        <passive_effect name="MaxRange" operation="base_set" value="450" tags="perkDeadEye"/>
+        <passive_effect name="DamageFalloffRange" operation="base_set" value="300" tags="perkDeadEye"/>
+        <passive_effect name="DamageFalloffRange" operation="perc_add" value="-.1,.05" tier="1,6" tags="perkDeadEye"/>
+        <!-- random effective rng -->
+        <passive_effect name="RoundsPerMinute" operation="base_set" value="250" tags="perkDeadEye"/>
+        <passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkDeadEye"/>
+        <passive_effect name="MagazineSize" operation="base_set" value="10" tags="perkDeadEye"/>
+        <passive_effect name="ReloadSpeedMultiplier" operation="base_set" value="1" tags="perkDeadEye"/>
+        <!-- 2.7s -->
+        <passive_effect name="ModSlots" operation="base_set" value="4,4,4,4,5,6" tier="1,2,3,4,5,6"/>
+        <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
+        <passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+        <passive_effect name="EntityDamage" operation="base_add" value="53" tags="perkDeadEye"/>
+        <!-- damage offset -->
+        <passive_effect name="EntityDamage" operation="perc_add" value="-.02,.02" tags="perkDeadEye"/>
+        <!-- random EntityDmg -->
+        <passive_effect name="EntityDamage" operation="perc_add" value=".05,.25" tier="2,6" tags="perkDeadEye"/>
+        <!-- tier bonus -->
+        <passive_effect name="BlockDamage" operation="perc_add" value="-.08,.08" tags="perkDeadEye"/>
+        <!-- random BlockDmg -->
+        <passive_effect name="BlockDamage" operation="perc_add" value=".15,.75" tier="2,6" tags="perkDeadEye"/>
+        <!-- tier bonus -->
+        <!-- <passive_effect name="DegradationMax" operation="perc_add" value="-.2,.2" tier="1,6" tags="perkDeadEye"/> -->
+        <!-- random DegMax -->
+        <!-- <passive_effect name="RoundsPerMinute" operation="perc_add" value="-.05,.05" tags="perkDeadEye"/> -->
+        <!-- random APM -->
+        <!-- <passive_effect name="MagazineSize" operation="base_add" value="-.5,1.6"/> -->
+        <!-- random MagazineSize -->
+        <passive_effect name="WeaponHandling" operation="perc_add" value="-.08,.08" tags="perkDeadEye"/>
+        <!-- random WeaponHandling -->
+
+        <passive_effect name="SpreadDegreesVertical" operation="base_set" value="6" tags="perkDeadEye"/>
+        <passive_effect name="SpreadDegreesHorizontal" operation="base_set" value="6" tags="perkDeadEye"/>
+        <passive_effect name="SpreadMultiplierAiming" operation="base_set" value=".06" tags="perkDeadEye"/>
+        <passive_effect name="SpreadMultiplierCrouching" operation="base_set" value=".8" tags="perkDeadEye"/>
+        <passive_effect name="SpreadMultiplierWalking" operation="base_set" value="1.5" tags="perkDeadEye"/>
+        <passive_effect name="SpreadMultiplierRunning" operation="base_set" value="2" tags="perkDeadEye"/>
+
+        <passive_effect name="KickDegreesVerticalMin" operation="base_set" value="1.5" tags="perkDeadEye"/>
+        <passive_effect name="KickDegreesVerticalMax" operation="base_set" value="3.0" tags="perkDeadEye"/>
+        <passive_effect name="KickDegreesHorizontalMin" operation="base_set" value="-.2" tags="perkDeadEye"/>
+        <passive_effect name="KickDegreesHorizontalMax" operation="base_set" value=".2" tags="perkDeadEye"/>
+
+        <passive_effect name="IncrementalSpreadMultiplier" operation="base_set" value="11" tags="perkDeadEye"/>
+        <passive_effect name="WeaponHandling" operation="base_set" value=".75" tags="perkDeadEye"/>
+
+        <passive_effect name="DegradationMax" operation="base_set" value="700,1100" tier="1,6" tags="perkDeadEye"/>
+        <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkDeadEye"/>
+
+        <passive_effect name="DamageModifier" operation="base_add" value="200" tags="head"/>
+        <triggered_effect trigger="onSelfHoldingItemCreated" action="SetTransformActive" active="true" parent_transform="#HeldItemRoot" transform_path="AimRefGroupIron"/>
+      </effect_group>
+    </item>
+  </append>
+ 
+</configs>

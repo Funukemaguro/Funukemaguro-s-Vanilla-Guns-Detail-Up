@@ -1,0 +1,139 @@
+<addnew>
+  <!--染料(Dye)-->
+  <!--ブラウン-->
+  <append xpath="/item_modifiers/item_modifier[@name='modDyeBrown']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="TintColor" value="21,6,0"/>
+    </item_property_overrides>
+  </append>
+  <!--レッド-->
+  <append xpath="/item_modifiers/item_modifier[@name='modDyeRed']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="TintColor" value="36,0,0"/>
+    </item_property_overrides>
+  </append>
+  <!--オレンジ-->
+  <append xpath="/item_modifiers/item_modifier[@name='modDyeOrange']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="TintColor" value="69,24,0"/>
+    </item_property_overrides>
+  </append>
+  <!--イエロー-->
+  <append xpath="/item_modifiers/item_modifier[@name='modDyeYellow']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="TintColor" value="51,33,0"/>
+    </item_property_overrides>
+  </append>
+  <!--グリーン-->
+  <append xpath="/item_modifiers/item_modifier[@name='modDyeGreen']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="TintColor" value="3,17,0"/>
+    </item_property_overrides>
+  </append>
+  <!--ブルー-->
+  <append xpath="/item_modifiers/item_modifier[@name='modDyeBlue']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="TintColor" value="0,6,24"/>
+    </item_property_overrides>
+  </append>
+  <!--パープル-->
+  <append xpath="/item_modifiers/item_modifier[@name='modDyePurple']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="TintColor" value="8,3,16"/>
+    </item_property_overrides>
+  </append>
+  <!--ブラック-->
+  <append xpath="/item_modifiers/item_modifier[@name='modDyeBlack']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="TintColor" value="0,0,0"/>
+    </item_property_overrides>
+  </append>
+  <!--ピンク-->
+  <append xpath="/item_modifiers/item_modifier[@name='modDyePink']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="TintColor" value="74,15,26"/>
+    </item_property_overrides>
+  </append>
+
+  
+  <!-- リレックスサイト (Reflex Sight) -->
+  <append xpath="/item_modifiers/item_modifier[@name='modGunReflexSight']">
+    <effect_group tiered="false" name="external attachment prefab (FNK)">
+      <triggered_effect trigger="onSelfHoldingItemCreated" action="AttachPrefabToHeldItem" prefab="#@modfolder:Resources/VanillaUpdetail.unity3d?Barska1x.Prefab" parent_transform="ScopeTarget">
+        <requirement name="HoldingItemHasTags" tags="AKMJunk"/>
+      </triggered_effect>
+    </effect_group>
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="CrosshairOnAim" value="false"/>
+      <property name="SightsCameraOffset" value="0,0,0"/>
+      <property name="ScopeCameraOffset" value="0,0,0"/>
+      <property name="ScopeScale" value="0,0,0"/>
+    </item_property_overrides>
+  </append>
+  <!-- 2xスコープ (2ｘScope) -->
+  <append xpath="/item_modifiers/item_modifier[@name='modGunScopeSmall']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="Zoom_max_out" value="55"/>
+      <property name="Zoom_max_in" value="55"/>
+      <property name="DynamicSensitivityRange" value="2,2"/>
+      <property name="ForceFovRange" value="10,10"/>
+      <property name="ZoomRatio" value="2"/>
+      <property name="CrosshairOnAim" value="false"/>
+      <property name="Zoom_overlay" value=""/>
+      <property name="CrosshairOnAim" value="false"/>
+      <property name="SightsCameraOffset" value="0,0,0"/>
+      <property name="ScopeCameraOffset" value="0,0,0"/>
+      <property name="ScopeScale" value="0,0,0"/>
+    </item_property_overrides>
+  </append>
+  <!-- 4xスコープ (4ｘScope) -->
+  <append xpath="/item_modifiers/item_modifier[@name='modGunScopeMedium']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="Zoom_max_out" value="55"/>
+      <property name="Zoom_max_in" value="55"/>
+      <property name="DynamicSensitivityRange" value="4,4"/>
+      <property name="ForceFovRange" value="6,6"/>
+      <property name="ZoomRatio" value="4"/>
+      <property name="Zoom_overlay" value=""/>
+      <property name="CrosshairOnAim" value="false"/>
+      <property name="SightsCameraOffset" value="0,0,0"/>
+      <property name="ScopeCameraOffset" value="0,0,0"/>
+      <property name="ScopeScale" value="0,0,0"/>
+    </item_property_overrides>
+  </append>
+  <!-- 8xスコープ (8ｘScope) -->
+  <append xpath="/item_modifiers/item_modifier[@name='modGunScopeLarge']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="Zoom_max_out" value="55"/>
+      <property name="Zoom_max_in" value="55"/>
+      <property name="DynamicSensitivityRange" value="1,8"/>
+      <property name="ForceFovRange" value="27,3.375"/>
+      <property name="ZoomRatioMin" value="1"/>
+      <property name="ZoomRatio" value="8"/>
+      <property name="Zoom_overlay" value=""/>
+      <property name="SightsCameraOffset" value="0,0,0"/>
+      <property name="ScopeCameraOffset" value="0,0,0"/>
+      <property name="ScopeScale" value="0,0,0"/>
+      <property name="CrosshairOnAim" value="false"/>
+    </item_property_overrides>
+  </append>
+  <!-- サプレッサー (Suppressor) -->
+  <append xpath="/item_modifiers/item_modifier[@name='modGunSoundSuppressorSilencer']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="Sound_start" value="FNK_AKM_s_fire"/>
+      <property name="Sound_loop" value="FNK_AKM_s_fire"/>
+      <property name="Particles_muzzle_fire" value="#@modfolder:Resources/VanillaUpdetail.unity3d?AssaultRifleMuzzleflashSup.Prefab"/>
+      <property name="Particles_muzzle_fire_fpv" value="#@modfolder:Resources/VanillaUpdetail.unity3d?AssaultRifleMuzzleflashSup.Prefab"/>
+    </item_property_overrides>
+  </append>
+  <!-- 延長バレル (Barrel Extender) -->
+  
+  <!--バーストトリガー(Trigger Group Burst)-->
+  <append xpath="/item_modifiers/item_modifier[@name='modGunTriggerGroupBurst']">
+    <item_property_overrides name="gunMGT1AK47">
+      <property name="FireMode0.BurstCount" value="3"/>
+      <property name="FireMode0.IsFullAuto" value="False"/>
+      <property name="FireMode0.ModeName" value="ttFiringModeBurst3"/>
+    </item_property_overrides>
+  </append>
+</addnew>

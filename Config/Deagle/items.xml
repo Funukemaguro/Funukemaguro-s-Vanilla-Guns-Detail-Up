@@ -1,0 +1,127 @@
+<configs>
+  <append xpath="/items">
+    <item name="gunHandgunT3DesertVulture">
+      <property name="Tags" value="DeagleJunk,FNK,ReflexUnique,4xscopeUnique,2xscopeExcluded,weapon,ranged,revolver,44enforcer,holdBreathAiming,reloadPenalty,gun,shortRange,pistol,barrelAttachments,sideAttachments,smallTopAttachments,mediumTopAttachments,magazine,drumMagazine,firingMode,attAgility,perkGunslinger,attachmentsIncluded,canHaveCosmetic,handgunSkill,enforcerReload"/>
+      <property name="ItemClassModules" value="MultiItem,KFCommonUtilityLib"/>
+      <property name="BoundItemName" value="meleeWpnPistolBash"/>
+      <property name="DisplayType" value="rangedGun"/>
+      <property name="HoldType" value="75"/>
+      <property name="Meshfile" value="#@modfolder:Resources/VanillaUpdetail.unity3d?DeagleJunk.Prefab"/>
+      <property name="DropMeshfile" value="#@modfolder:Resources/VanillaUpdetail.unity3d?DeagleJunkDrop.Prefab"/>
+      <property name="Material" value="MHandGunParts"/>
+      <property name="TintColor" value="6, 2, 0"/>
+      <property name="Weight" value="7"/>
+      <property name="ScrapTimeOverride" value="10.0"/>
+      <property name="RepairTools" value="resourceRepairKit"/>
+      <property name="DegradationBreaksAfter" value="false"/>
+      <property name="SoundJammed" value="weapon_jam"/>
+      <property name="Attachments" value="meleeToolFlashlight02"/>
+      <property name="CrosshairOnAim" value="false"/>
+      <!-- aimTest -->
+      <property name="CrosshairUpAfterShot" value="true"/>
+      <!-- aimTest -->
+      <property name="Sound_Sight_In" value="pistol_sight_in"/>
+      <property name="Sound_Sight_Out" value="pistol_sight_out"/>
+      <property name="LightSource" value="lightSource"/>
+      <!-- Start: Needed for the attachment flashlight -->
+      <property name="ActivateObject" value="Attachments/flashlight/lightSource"/>
+      <property name="AttachmentFlashlight" value="flashlight02"/>
+      <!-- End: Needed for the attachment flashlight -->
+      <property name="Group" value="Ammo/Weapons,Ranged Weapons"/>
+      <property name="RepairExpMultiplier" value="10.8"/>
+      <property name="LightValue" value=".45"/>
+      <property name="EconomicValue" value="5000"/>
+      <property name="TraderStageTemplate" value="baseTier3"/>
+      <!-- gunHandgunT3DesertVulture -->
+      <property name="UnlockedBy" value="craftingHandguns"/>
+      <!-- gunHandgunT3DesertVultureSchematic, -->
+      <property name="ShowQuality" value="true"/>
+      <property name="SoundUnholster" value="weapon_unholster"/>
+      <property name="SoundHolster" value="weapon_holster"/>
+      <property name="SoundPickup" value="pistol_grab"/>
+      <property name="SoundPlace" value="pistol_place"/>
+      
+      <property class="Action0">
+        <property name="Class" value="Ranged"/>
+        <property name="ItemActionModules" value="InterruptReload,KFCommonUtilityLib;Inspectable,KFCommonUtilityLib;AnimationLocked,KFCommonUtilityLib;InvariableRPM,KFCommonUtilityLib;DynamicMuzzleFlash,KFCommonUtilityLib"/>
+        <property name="Magazine_items" value="ammo44MagnumBulletBall,ammo44MagnumBulletHP,ammo44MagnumBulletAP"/>
+        <property name="Sound_start" value="FNK_Deagle_fire"/>
+        <property name="Sound_loop" value="FNK_Deagle_fire"/>
+        <property name="Sound_end" value=""/>
+        <property name="Sound_empty" value="dryfire"/>
+        <property name="AutoReload" value="false"/>
+        <property name="Particles_muzzle_fire" value="#@modfolder:Resources/VanillaUpdetail.unity3d?MagnamMuzzleflash"/>
+        <property name="Particles_muzzle_fire_fpv" value="#@modfolder:Resources/VanillaUpdetail.unity3d?MagnamMuzzleflash"/>
+        <property name="triggerEffectTriggerPullDualsense" value="PistolTrigger"/>
+        <property name="triggerEffectTriggerPullXbox" value="PistolTrigger"/>
+        <property name="triggerEffectShootDualsense" value="PistolShoot"/>
+        <property name="triggerEffectShootXbox" value="PistolShoot"/>
+        
+      </property>
+      <property class="Action1">
+        <property name="Class" value="Zoom"/>
+        <property name="ItemActionModules" value="DynamicSensitivity,KFCommonUtilityLib;VariableZoom,KFCommonUtilityLib;ProceduralAiming,KFCommonUtilityLib"/>
+        <property name="Zoom_max_out" value="55"/>
+        <property name="Zoom_max_in" value="55"/>
+        <property name="SightsCameraOffset" value="0,0,0"/>
+        <property name="ScopeCameraOffset" value="0,0,0"/>
+        <property name="ScopeScale" value="0,0,0"/>
+        <property name="zoomTriggerEffectPullDualsense" value="PistolZoom"/>
+        <property name="zoomTriggerEffectPullXb" value="PistolZoom"/>
+      </property>
+      <effect_group name="gunHandgunT3DesertVulture">
+        
+        <passive_effect name="MaxRange" operation="base_set" value="150" tags="perkGunslinger"/>
+        <passive_effect name="DamageFalloffRange" operation="base_set" value="80" tags="perkGunslinger"/>
+        <passive_effect name="DamageFalloffRange" operation="perc_add" value="-.2,.2" tier="1,6" tags="perkGunslinger"/>
+        <!-- random effective rng -->
+        <passive_effect name="RoundsPerMinute" operation="base_set" value="130" tags="perkGunslinger"/>
+        <passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkGunslinger"/>
+        <passive_effect name="MagazineSize" operation="base_set" value="8.8" tags="perkGunslinger"/>
+        <passive_effect name="ReloadSpeedMultiplier" operation="base_set" value="1" tags="perkGunslinger"/>
+        <!-- 2s -->
+        <passive_effect name="ModSlots" operation="base_set" value="3,3,3,4,5,6" tier="1,2,3,4,5,6"/>
+        <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
+        <passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+        <passive_effect name="EntityDamage" operation="base_add" value="20" tags="perkGunslinger"/>
+        <passive_effect name="EntityDamage" operation="perc_add" value="-.02,.02" tags="perkGunslinger"/>
+        <!-- random EntityDmg -->
+        <passive_effect name="EntityDamage" operation="perc_add" value=".05,.25" tier="2,6" tags="perkGunslinger"/>
+        <!-- tier bonus -->
+        <passive_effect name="BlockDamage" operation="perc_add" value="-.08,.08" tags="perkGunslinger"/>
+        <!-- random BlockDmg -->
+        <passive_effect name="BlockDamage" operation="perc_add" value=".15,.75" tier="2,6" tags="perkGunslinger"/>
+        <!-- tier bonus -->
+        <!-- <passive_effect name="DegradationMax" operation="perc_add" value="-.2,.2" tier="1,6" tags="perkGunslinger"/> -->
+        <!-- random DegMax -->
+        <!-- <passive_effect name="RoundsPerMinute" operation="perc_add" value="-.05,.05" tags="perkGunslinger"/> -->
+        <!-- random APM -->
+        <!-- <passive_effect name="MagazineSize" operation="perc_add" value="-.09,.09" tags="perkGunslinger"/> -->
+        <!-- random MagazineSize -->
+        <passive_effect name="WeaponHandling" operation="perc_add" value="-.08,.08" tags="perkGunslinger"/>
+        <!-- random WeaponHandling -->
+
+        <passive_effect name="SpreadDegreesVertical" operation="base_set" value="1.3" tags="perkGunslinger"/>
+        <passive_effect name="SpreadDegreesHorizontal" operation="base_set" value="1.3" tags="perkGunslinger"/>
+        <passive_effect name="SpreadMultiplierAiming" operation="base_set" value=".35" tags="perkGunslinger"/>
+        <passive_effect name="SpreadMultiplierCrouching" operation="base_set" value=".8" tags="perkGunslinger"/>
+        <passive_effect name="SpreadMultiplierWalking" operation="base_set" value="1.5" tags="perkGunslinger"/>
+        <passive_effect name="SpreadMultiplierRunning" operation="base_set" value="2.2" tags="perkGunslinger"/>
+
+        <passive_effect name="KickDegreesVerticalMin" operation="base_set" value="3.5" tags="perkGunslinger"/>
+        <passive_effect name="KickDegreesVerticalMax" operation="base_set" value="4" tags="perkGunslinger"/>
+        <passive_effect name="KickDegreesHorizontalMin" operation="base_set" value="-.3" tags="perkGunslinger"/>
+        <passive_effect name="KickDegreesHorizontalMax" operation="base_set" value=".15" tags="perkGunslinger"/>
+
+        <passive_effect name="IncrementalSpreadMultiplier" operation="base_set" value="3.2" tags="perkGunslinger"/>
+        <passive_effect name="WeaponHandling" operation="base_set" value=".6" tags="perkGunslinger"/>
+
+        <passive_effect name="DegradationMax" operation="base_set" value="500,700" tier="1,6" tags="perkGunslinger"/>
+        <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkGunslinger"/>
+        <triggered_effect trigger="onSelfHoldingItemCreated" action="AttachPrefabToHeldItem" prefab="#@modfolder:Resources/VanillaUpdetail.unity3d?DeagleJunkGrip.Prefab" parent_transform="DefaultGripTarget"/>
+        <triggered_effect trigger="onSelfHoldingItemCreated" action="SetTransformActive" active="true" parent_transform="#HeldItemRoot" transform_path="AimRefGroupIron"/>
+      </effect_group>
+    </item>    
+  </append>
+  
+</configs>

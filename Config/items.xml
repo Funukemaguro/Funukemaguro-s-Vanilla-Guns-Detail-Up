@@ -1,0 +1,349 @@
+<configs>
+  <include filename="AutoShotgun/items.xml"/>
+  <include filename="44Magnum/items.xml"/>
+<include filename="DoubleBarrel/items.xml"/>
+  <include filename="Pistol/items.xml"/>
+  <include filename="Deagle/items.xml"/>
+  <include filename="TacticalAssault/items.xml"/>
+  <include filename="SniperRifle/items.xml"/>
+  <include filename="SMG5/items.xml"/>
+  <include filename="AKM/items.xml"/>
+  <include filename="M60/items.xml"/>
+  <include filename="LeverAction/items.xml"/>
+  <include filename="PumpAction/items.xml"/>
+  <include filename="HuntingRifle/items.xml"/>
+  
+  <!--12Gauge-->
+  <append xpath="/items/item[@name='ammoShotgunShell']">
+    <effect_group tiered="false" name="Shell Display">
+      <requirement name="AmmoIndexIs" value="0"/>
+      <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="0"></triggered_effect>
+      <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="0"></triggered_effect>
+    </effect_group>
+    <effect_group name="ammoShotgunShell" tiered="false">
+      <passive_effect name="MaxRange" operation="base_set" value="40" tags="perkBoomstick"/>
+      <passive_effect name="DamageFalloffRange" operation="base_set" value="20" tags="perkBoomstick"/>
+    </effect_group>
+  </append>
+  <append xpath="/items/item[@name='ammoShotgunSlug']">
+    <effect_group tiered="false" name="Shell Display">
+      <requirement name="AmmoIndexIs" value="3"/>
+      <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="3"></triggered_effect>
+      <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="3"></triggered_effect>
+    </effect_group>
+    <effect_group name="ammoShotgunSlug" tiered="false">
+      <passive_effect name="MaxRange" operation="base_set" value="120" tags="perkBoomstick"/>
+      <passive_effect name="DamageFalloffRange" operation="base_set" value="80" tags="perkBoomstick"/>
+    </effect_group>
+  </append>
+  <append xpath="/items/item[@name='ammoShotgunBreachingSlug']">
+    <effect_group tiered="false" name="Shell Display">
+      <requirement name="AmmoIndexIs" value="4"/>
+      <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="4"></triggered_effect>
+      <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="4"></triggered_effect>
+    </effect_group>
+  </append>
+  <!--9x19-->
+  <append xpath="/items/item[@name='ammo9mmBulletBall']">
+    <effect_group tiered="false" name="Shell Display">
+      <requirement name="AmmoIndexIs" value="0"/>
+      <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="0"></triggered_effect>
+      <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="0"></triggered_effect>
+    </effect_group>
+  </append>
+  <append xpath="/items/item[@name='9mmBulletHP']">
+    <effect_group tiered="false" name="Shell Display">
+      <requirement name="AmmoIndexIs" value="1"/>
+      <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="1"></triggered_effect>
+      <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="1"></triggered_effect>
+    </effect_group>
+  </append>
+  <append xpath="/items/item[@name='ammo9mmBulletAP']">
+    <effect_group tiered="false" name="Shell Display">
+      <requirement name="AmmoIndexIs" value="2"/>
+      <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="2"></triggered_effect>
+      <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="2"></triggered_effect>
+    </effect_group>
+  </append>
+  <!--.44-->
+  <append xpath="/items/item[@name='ammo44MagnumBulletBall']">
+    <passive_effect name="MaxRange" operation="base_set" value="200"/>
+    <passive_effect name="DamageFalloffRange" operation="base_set" value="200"/>
+    <effect_group tiered="false" name="Shell Display">
+      <requirement name="AmmoIndexIs" value="0"/>
+      <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="0"></triggered_effect>
+      <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="0"></triggered_effect>
+    </effect_group>
+  </append>
+  <append xpath="/items/item[@name='ammo44MagnumBulletHP']">
+    <effect_group tiered="false" name="Shell Display">
+      <requirement name="AmmoIndexIs" value="1"/>
+      <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="1"></triggered_effect>
+      <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="1"></triggered_effect>
+    </effect_group>
+  </append>
+  <append xpath="/items/item[@name='ammo44MagnumBulletAP']">
+    <effect_group tiered="false" name="Shell Display">
+      <requirement name="AmmoIndexIs" value="2"/>
+      <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="2"></triggered_effect>
+      <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="2"></triggered_effect>
+    </effect_group>
+  </append>
+  
+    <!--7.62-->
+    <append xpath="/items/item[@name='ammo762mmBulletBall']">
+      <effect_group tiered="false" name="Shell Display">
+        <requirement name="AmmoIndexIs" value="0"/>
+        <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="0"></triggered_effect>
+        <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="0"></triggered_effect>
+      </effect_group>
+    </append>
+    <append xpath="/items/item[@name='ammo762mmBulletHP']">
+      <effect_group tiered="false" name="Shell Display">
+        <requirement name="AmmoIndexIs" value="1"/>
+        <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="1"></triggered_effect>
+        <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="1"></triggered_effect>
+      </effect_group>
+    </append>
+    <append xpath="/items/item[@name='ammo762mmBulletAP']">
+      <effect_group tiered="false" name="Shell Display">
+        <requirement name="AmmoIndexIs" value="2"/>
+        <triggered_effect trigger="onReloadAboutToStart" action="AnimatorSetInt" property="ammoIndex"  value="2"></triggered_effect>
+        <triggered_effect trigger="onSelfHoldingItemCreated" action="AnimatorSetInt" property="ammoIndex"  value="2"></triggered_effect>
+      </effect_group>
+    </append>
+    <append xpath="/items">
+    
+    
+    <!--Pistol Bash-->
+    <item name="meleeWpnPistolBash">
+      <property name="Tags" value="blunt,melee,grunting,light,perkFlurryOfFortitude,weapon,attFortitude,perkBrawler,noBlades,canHaveCosmetic,knuckleSkill"/>
+      <property name="CreativeMode" value="None"/>
+      <property name="Material" value="Mmetal"/>
+      <property name="TintColor" value="191, 172, 95"/>
+      <property name="Meshfile" value="@:Other/Items/Weapons/Melee/Knuckles/knucklesRight_Prefab.prefab"/>
+      <property name="HoldType" value="61"/>
+      <property name="ScrapTimeOverride" value="10.0"/>
+      <property name="RepairTools" value="resourceRepairKit"/>
+      <property name="DegradationBreaksAfter" value="false"/>
+      <property name="SoundJammed" value="ItemNeedsRepair"/>
+      <property name="SoundDestroy" value="wooddestroy1"/>
+      <property name="DisplayType" value="melee"/>
+      <property name="Canhold" value="true"/>
+      <property name="Group" value="Ammo/Weapons,Melee Weapons"/>
+      <property name="EconomicValue" value="500"/>
+      <property name="TraderStageTemplate" value="baseTier1"/>
+      <!-- meleeWpnKnucklesT1IronKnuckles -->
+      <property name="UnlockedBy" value="craftingKnuckles"/>
+      <!-- perkBrawler,meleeWpnKnucklesT1IronKnucklesSchematic, -->
+      <property name="ShowQuality" value="true"/>
+      <property name="SoundUnholster" value="weapon_unholster"/>
+      <property name="SoundHolster" value="weapon_holster"/>
+      <property name="SoundPickup" value="knuckles_iron_grab"/>
+      <property name="SoundPlace" value="knuckles_iron_place"/>
+
+      <property class="Action0">
+        <property name="Class" value="DynamicMelee"/>
+        <property name="Sphere" value=".1"/>
+        <property name="Damage_type" value="Bashing"/>
+        <property name="DynamicSoundStart" value="bashSwingLight"/>
+        <property name="ItemActionModules" value="DynamicGraze,KFCommonUtilityLib"/>
+        <property name="UseGrazingHits" value="true"/>
+        <property name="GrazeStart" value=".3"/>
+        <property name="GrazeEnd" value=".5"/>
+        <property name="SwingDegrees" value="90"/>
+        <property name="SwingAngle" value="-90"/>
+        <property class="HitSounds">
+          <property name="Override0" value="organic" param1="MeleeBashSmallGunHit"/>
+        </property>
+        <property class="GrazeSounds">
+          <property name="Override0" value="organic" param1="MeleeBashSmallGunHit"/>
+        </property>
+      </property>
+      <property class="Action1">
+        <!-- UseAction -->
+        <property name="Class" value="DynamicMelee"/>
+        <property name="Sound_start" value="bashSwingReal"/>
+        <property name="DynamicSoundStart" value="bashSwingHeavy"/>
+        <property name="ItemActionModules" value="DynamicGraze,KFCommonUtilityLib"/>
+        <property name="Sphere" value=".1"/>
+        <!-- limit to 0.15, else the sphere cast can overlap the target already -->
+        <property name="Damage_type" value="Bashing"/>
+        <property name="UsePowerAttackAnimation" value="true"/>
+        <property name="UseGrazingHits" value="true"/>
+        <property name="GrazeStart" value=".35"/>
+        <property name="GrazeEnd" value=".4"/>
+        <property name="SwingDegrees" value="30"/>
+        <property name="SwingAngle" value="90"/>
+        <property class="HitSounds">
+          <property name="Override0" value="organic" param1="metalhitorganic"/>
+        </property>
+        <property class="GrazeSounds">
+          <property name="Override0" value="organic" param1="metalhitcloth"/>
+        </property>
+      </property>
+      <effect_group name="meleeWpnPistolBash">
+        <passive_effect name="AttacksPerMinute" operation="base_set" value="60" tags="perkBrawler,perkFlurryOfFortitude"/>
+        <passive_effect name="StaminaLoss" operation="base_set" value="25" tags="primary"/>
+        <passive_effect name="DegradationMax" operation="base_set" value="300,700" tier="1,6" tags="perkBrawler"/>
+        <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkBrawler"/>
+        <passive_effect name="MaxRange" operation="base_set" value="2.0" tags="perkBrawler"/>
+        <passive_effect name="BlockRange" operation="base_set" value="3" tags="perkBrawler"/>
+        <passive_effect name="ModSlots" operation="base_set" value="2,2,2,3,3,4" tier="1,2,3,4,5,6"/>
+        <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
+        <passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+        <passive_effect name="EntityDamage" operation="base_set" value="15" tags="perkBrawler"/>
+        <passive_effect name="EntityDamage" operation="perc_add" value="-.04,.04" tags="perkBrawler"/>
+        <!-- random EntityDmg -->
+        <passive_effect name="EntityDamage" operation="perc_add" value=".1,.5" tier="2,6" tags="perkBrawler"/>
+        <!-- tier bonus -->
+        <passive_effect name="BlockDamage" operation="base_set" value="3.5" tags="perkBrawler"/>
+        <passive_effect name="BlockDamage" operation="perc_add" value="-.04,.04" tags="perkBrawler"/>
+        <!-- random BlockDmg -->
+        <passive_effect name="BlockDamage" operation="perc_add" value=".1,.5" tier="2,6" tags="perkBrawler"/>
+        <!-- tier bonus -->
+        <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="earth"/>
+        <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="stone"/>
+        <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="metal"/>
+      </effect_group>
+      <effect_group name="Knockdown">
+        <requirement name="!EntityTagCompare" target="other" tags="player"/>
+        <triggered_effect trigger="onSelfPrimaryActionGrazeHit" action="Ragdoll" duration="0" force="40" target="other"/>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="Ragdoll" duration="0" force="60" target="other"/>
+        <triggered_effect trigger="onSelfPrimaryActionGrazeHit" action="AddBuff" target="other" buff="buffInjuryStunned01"/>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryStunned01"/>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryKnockdown01">
+          <requirement name="ProgressionLevel" progression_name="perkBrawler" operation="Equals" value="1" />
+          <requirement name="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="10" />
+        </triggered_effect>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryKnockdown01">
+          <requirement name="ProgressionLevel" progression_name="perkBrawler" operation="Equals" value="2" />
+          <requirement name="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="20" />
+        </triggered_effect>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryKnockdown01">
+          <requirement name="ProgressionLevel" progression_name="perkBrawler" operation="Equals" value="3" />
+          <requirement name="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="30" />
+        </triggered_effect>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryKnockdown01">
+          <requirement name="ProgressionLevel" progression_name="perkBrawler" operation="Equals" value="4" />
+          <requirement name="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="40" />
+        </triggered_effect>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryKnockdown01">
+          <requirement name="ProgressionLevel" progression_name="perkBrawler" operation="Equals" value="5" />
+          <requirement name="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="50" />
+        </triggered_effect>
+      </effect_group>
+    </item>
+    
+    <!--Stock Bash-->
+    <item name="meleeWpnStockBash">
+      <property name="Tags" value="blunt,club,melee,grunting,light,longShaft,perkFlurryOfStrength,weapon,meleeWeapon,attStrength,perkPummelPete,canHaveCosmetic,clubSkill"/>
+      <property name="CreativeMode" value="None"/>
+      <property name="DisplayType" value="melee"/>
+      <property name="Group" value="Ammo/Weapons,Basics,Melee Weapons"/>
+      <property name="Meshfile" value="@:Other/Items/Weapons/Melee/ClubWood/clubWoodPrefab.prefab"/>
+      <property name="HoldType" value="2"/>
+      <property name="Material" value="Mmetal"/>
+      <property name="ScrapTimeOverride" value="10.0"/>
+      <property name="RepairTools" value="resourceWood"/>
+      <property name="SoundDestroy" value="wooddestroy1"/>
+      <property name="RepairExpMultiplier" value="5.5"/>
+      <property name="SellableToTrader" value="false"/>
+      <property name="EconomicBundleSize" value="1"/>
+      <property name="EconomicValue" value="200"/>
+      <property name="TraderStageTemplate" value="baseTier0"/>
+      <!-- meleeWpnClubT0WoodenClub -->
+      <property name="ShowQuality" value="true"/>
+      <property name="SoundUnholster" value="weapon_unholster"/>
+      <property name="SoundHolster" value="weapon_holster"/>
+      <property name="SoundPickup" value="club_wood_grab"/>
+      <property name="SoundPlace" value="club_wood_place"/>
+
+      <property class="Action0">
+        <property name="Class" value="DynamicMelee"/>
+        <property name="Sound_start" value="bashSwingReal"/>
+        <property name="DynamicSoundStart" value="bashSwingLight"/>
+        <property name="ItemActionModules" value="DynamicGraze,KFCommonUtilityLib"/>
+        <property name="Sphere" value=".1"/>
+        <property name="UseGrazingHits" value="true"/>
+        <property name="GrazeStart" value=".25"/>
+        <property name="GrazeEnd" value=".32"/>
+        <property name="SwingDegrees" value="65"/>
+        <property name="SwingAngle" value="180"/>
+        <property class="HitSounds">
+          <property name="Override0" value="organic" param1="MeleeBashMediumGunHit"/>
+        </property>
+        <property class="GrazeSounds">
+          <property name="Override0" value="organic" param1="MeleeBashMediumGunHit"/>
+        </property>
+      </property>
+      <property class="Action1">
+        <!-- UseAction -->
+        <property name="Class" value="DynamicMelee"/>
+        <property name="Sound_start" value="bashSwingReal"/>
+        <property name="DynamicSoundStart" value="bashSwingHeavy"/>
+        <property name="ItemActionModules" value="DynamicGraze,KFCommonUtilityLib"/>
+        <property name="Sphere" value=".15"/>
+        <property name="UsePowerAttackAnimation" value="true"/>
+        <property name="UseGrazingHits" value="true"/>
+        <property name="IsHorizontalSwing" value="true"/>
+        <property name="GrazeStart" value=".25"/>
+        <property name="GrazeEnd" value=".32"/>
+        <property name="SwingDegrees" value="120"/>
+        <property name="SwingAngle" value="90"/>
+      </property>
+      <effect_group name="meleeWpnStockBash">
+        <passive_effect name="AttacksPerMinute" operation="base_set" value="55" tags="perkPummelPete,perkFlurryOfStrength"/>
+        <passive_effect name="StaminaLoss" operation="base_set" value="35" tags="primary"/>
+        <passive_effect name="DegradationMax" operation="base_set" value="100,200" tier="1,6" tags="perkPummelPete"/>
+        <passive_effect name="DegradationPerUse" operation="base_set" value="0" tags="perkPummelPete"/>
+        <passive_effect name="MaxRange" operation="base_set" value="2.4" tags="perkPummelPete"/>
+        <passive_effect name="BlockRange" operation="base_set" value="3" tags="perkPummelPete"/>
+        <passive_effect name="ModSlots" operation="base_set" value="1,1,1,2,2,3" tier="1,2,3,4,5,6"/>
+        <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
+        <passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+        <passive_effect name="EntityDamage" operation="base_set" value="30"/>
+        <!-- meleeWpnClubT0WoodenClub -->
+        <passive_effect name="EntityDamage" operation="perc_add" value=".1,.5" tier="2,6" tags="perkPummelPete"/>
+        <!-- tier bonus -->
+        <passive_effect name="BlockDamage" operation="base_set" value="11"/>
+        <passive_effect name="BlockDamage" operation="perc_add" value=".1,.5" tier="2,6" tags="perkPummelPete"/>
+        <!-- tier bonus -->
+        <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="earth"/>
+        <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="stone"/>
+        <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="metal"/>
+        <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="allHarvest"/>
+        <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="allToolsHarvest"/>
+        <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="oreWoodHarvest"/>
+      </effect_group>
+      <effect_group name="Knockdown">
+        <requirement name="!EntityTagCompare" target="other" tags="player"/>
+        <triggered_effect trigger="onSelfPrimaryActionGrazeHit" action="Ragdoll" duration="0" force="40" target="other"/>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="Ragdoll" duration="0" force="60" target="other"/>
+        <triggered_effect trigger="onSelfPrimaryActionGrazeHit" action="AddBuff" target="other" buff="buffInjuryStunned01"/>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryStunned01"/>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryKnockdown01">
+          <requirement name="ProgressionLevel" progression_name="perkPummelPete" operation="Equals" value="1" />
+          <requirement name="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="15" />
+        </triggered_effect>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryKnockdown01">
+          <requirement name="ProgressionLevel" progression_name="perkPummelPete" operation="Equals" value="2" />
+          <requirement name="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="30" />
+        </triggered_effect>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryKnockdown01">
+          <requirement name="ProgressionLevel" progression_name="perkPummelPete" operation="Equals" value="3" />
+          <requirement name="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="45" />
+        </triggered_effect>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryKnockdown01">
+          <requirement name="ProgressionLevel" progression_name="perkPummelPete" operation="Equals" value="4" />
+          <requirement name="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="60" />
+        </triggered_effect>
+        <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryKnockdown01">
+          <requirement name="ProgressionLevel" progression_name="perkPummelPete" operation="Equals" value="5" />
+          <requirement name="RandomRoll" seed_type="Random" min_max="0,100" operation="LTE" value="75" />
+        </triggered_effect>
+      </effect_group>
+    </item>
+    
+  </append>
+</configs>

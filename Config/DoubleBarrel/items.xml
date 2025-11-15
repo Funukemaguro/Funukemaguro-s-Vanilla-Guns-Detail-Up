@@ -1,0 +1,131 @@
+<configs>
+  <append xpath="/items">
+    <item name="gunShotgunT1DoubleBarrel">
+      <property name="Tags" value="CzHammerJunk,FNK,LaserIncluded,FlashlightIncluded,ReflexUnique,4xscopeUniqe,2xscopeExcluded,ForeGripIncluded,weapon,ranged,smallTopAttachments,mediumTopAttachments,holdBreathAiming,reloadPenalty,gun,shotgun,shortRange,dBarrel,barrelAttachments,sideAttachments,stock,bottomAttachments,attStrength,perkBoomstick,canHaveCosmetic,attachmentsIncluded,shotgunSkill"/>
+      <property name="ItemClassModules" value="MultiItem,KFCommonUtilityLib"/>
+      <property name="BoundItemName" value="meleeWpnStockBash"/>
+      <property name="DisplayType" value="rangedShotgunNoMag"/>
+      <property name="HoldType" value="56"/>
+      <property name="Meshfile" value="#@modfolder:Resources/VanillaUpdetail.unity3d?CzHammerJunk.Prefab"/>
+      <property name="DropMeshfile" value="#@modfolder:Resources/VanillaUpdetail.unity3d?CzHammerJunkDrop.Prefab"/>
+      <property name="Material" value="MShotgunParts"/>
+      <property name="TintColor" value="1, 1, 1"/>
+      <property name="Weight" value="1"/>
+      <property name="ScrapTimeOverride" value="10.0"/>
+      <property name="RepairTools" value="resourceRepairKit"/>
+      <property name="DegradationBreaksAfter" value="false"/>
+      <property name="SoundJammed" value="weapon_jam"/>
+      <property name="Attachments" value="meleeToolFlashlight02"/>
+      <property name="CrosshairOnAim" value="false"/>
+      <!-- aimTest -->
+      <property name="CrosshairUpAfterShot" value="true"/>
+      <!-- aimTest -->
+      <property name="Sound_Sight_In" value="rifle_sight_in"/>
+      <property name="Sound_Sight_Out" value="rifle_sight_out"/>
+      <property name="LightSource" value="lightSource"/>
+      <!-- Start: Needed for the attachment flashlight -->
+      <property name="ActivateObject" value="Attachments/flashlight/lightSource"/>
+      <property name="AttachmentFlashlight" value="meleeToolFlashlight02"/>
+      <!-- End: Needed for the attachment flashlight -->
+      <property name="Group" value="Ammo/Weapons,Ranged Weapons"/>
+      <property name="RepairExpMultiplier" value="10.8"/>
+      <property name="LightValue" value=".45"/>
+      <property name="EconomicValue" value="500"/>
+      <property name="TraderStageTemplate" value="baseTier1"/>
+      <!-- gunShotgunT1DoubleBarrel -->
+      <property name="UnlockedBy" value="craftingShotguns"/>
+      <!-- perkBoomstick,gunShotgunT1DoubleBarrelSchematic, -->
+      <property name="ShowQuality" value="true"/>
+      <property name="SoundUnholster" value="weapon_unholster"/>
+      <property name="SoundHolster" value="weapon_holster"/>
+      <property name="SoundPickup" value="shotgun_wood_grab"/>
+      <property name="SoundPlace" value="shotgun_wood_place"/>
+      
+      <property class="Action0">
+        <property name="Class" value="Ranged"/>
+        <property name="ItemActionModules" value="InterruptReload,KFCommonUtilityLib;Inspectable,KFCommonUtilityLib;AnimationLocked,KFCommonUtilityLib;InvariableRPM,KFCommonUtilityLib;DynamicMuzzleFlash,KFCommonUtilityLib;FireModeSelector,KFCommonUtilityLib"/>
+        <property name="FireMode0.BurstCount" value="1"/>
+        <property name="FireMode0.IsFullAuto" value="false"/>
+        <property name="FireMode0.ModeName" value="DBSingle"/>
+        <property name="FireMode1.BurstCount" value="2"/>
+        <property name="FireMode1.IsFullAuto" value="false"/>
+        <property name="FireMode1.ModeName" value="DBDouble"/>
+        <property name="InstantFiringCancel" value="true"/>
+        <property name="Delay" value=".8"/>
+        <!-- obsolete if rounds per minute exists -->
+        <property name="Magazine_items" value="ammoShotgunShell,ammoShotgunSlug,ammoShotgunBreachingSlug"/>
+        <property name="Reload_time" value="2.6"/>
+        <property name="Sound_start" value="FNK_DBS_fire"/>
+        <property name="Sound_repeat" value=""/>
+        <property name="Sound_end" value=""/>
+        <property name="Sound_empty" value="dryfire"/>
+        <property name="AutoReload" value="false"/>
+        <property name="Particles_muzzle_fire" value="#@modfolder:Resources/VanillaUpdetail.unity3d?ShotgunMuzzleflash.Prefab"/>
+        <property name="Particles_muzzle_fire_fpv" value="#@modfolder:Resources/VanillaUpdetail.unity3d?ShotgunMuzzleflash.Prefab"/>
+        <property name="ScopeOffset" value="0,0,0"/>
+        <property name="SideOffset" value="0,0,0"/>
+        <property name="BarrelOffset" value="0,0,0"/>
+        <property name="RapidTrigger" value="true"/>
+        <property name="triggerEffectTriggerPullDualsense" value="ShotgunTrigger"/>
+        <property name="triggerEffectTriggerPullXbox" value="ShotgunTrigger"/>
+        <property name="triggerEffectShootDualsense" value="ShotgunShoot"/>
+        <property name="triggerEffectShootXbox" value="PistolShoot"/>
+      </property>
+      <property class="Action1">
+        <property name="Class" value="Zoom"/>
+        <property name="ItemActionModules" value="DynamicSensitivity,KFCommonUtilityLib;VariableZoom,KFCommonUtilityLib;ProceduralAiming,KFCommonUtilityLib"/>
+        <property name="Zoom_max_out" value="55"/>
+        <property name="Zoom_max_in" value="55"/>
+        <property name="SightsCameraOffset" value="0,0,0"/>
+        <property name="ScopeCameraOffset" value="0,0,0"/>
+        <property name="ScopeScale" value="0,0,0"/>
+        <property name="zoomTriggerEffectPullDualsense" value="PistolZoom"/>
+        <property name="zoomTriggerEffectPullXb" value="PistolZoom"/>
+      </property>
+      <effect_group name="gunShotgunT1DoubleBarrel">
+        <passive_effect name="RoundsPerMinute" operation="base_set" value="1" tags="perkBoomstick"/>
+        <passive_effect name="RoundsPerMinute" operation="base_set" value="1000" tags="perkBoomstick">
+          <requirement name="FireModeIs,KFCommonUtilityLib" index="1"/>
+        </passive_effect>
+        <passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkBoomstick"/>
+        <passive_effect name="MagazineSize" operation="base_set" value="2" tags="perkBoomstick"/>
+        <!-- <passive_effect name="ReloadSpeedMultiplier" operation="base_set" value="1" tags="perkBoomstick"/>2.3s -->
+        <passive_effect name="ModSlots" operation="base_set" value="2,2,3,4,5,6" tier="1,2,3,4,5,6"/>
+        <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
+        <passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+        <passive_effect name="EntityDamage" operation="base_add" value="1" tags="perkBoomstick"/>
+        <!-- damage offset -->
+        <passive_effect name="EntityDamage" operation="perc_add" value="-.02,.02" tags="perkBoomstick"/>
+        <!-- random EntityDmg -->
+        <passive_effect name="EntityDamage" operation="perc_add" value=".05,.25" tier="2,6" tags="perkBoomstick"/>
+        <!-- tier bonus -->
+        <passive_effect name="BlockDamage" operation="perc_add" value="-.08,.08" tags="perkBoomstick"/>
+        <!-- random BlockDmg -->
+        <passive_effect name="BlockDamage" operation="perc_add" value=".15,.75" tier="2,6" tags="perkBoomstick"/>
+        <!-- tier bonus -->
+        <!-- <passive_effect name="DegradationMax" operation="perc_add" value="-.2,.2" tier="1,6" tags="perkBoomstick"/> -->
+        <!-- random DegMax -->
+        <!-- <passive_effect name="RoundsPerMinute" operation="perc_add" value="-.05,.05" tags="perkBoomstick"/> -->
+        <!-- random APM -->
+        <passive_effect name="WeaponHandling" operation="perc_add" value="-.08,.08" tags="perkBoomstick"/>
+        <!-- random WeaponHandling -->
+
+        <passive_effect name="KickDegreesVerticalMin" operation="base_set" value="4.2" tags="perkBoomstick"/>
+        <passive_effect name="KickDegreesVerticalMax" operation="base_set" value="4.2" tags="perkBoomstick"/>
+        <passive_effect name="KickDegreesHorizontalMin" operation="base_set" value="-2.5" tags="perkBoomstick"/>
+        <passive_effect name="KickDegreesHorizontalMax" operation="base_set" value="2.5" tags="perkBoomstick"/>
+
+        <passive_effect name="IncrementalSpreadMultiplier" operation="base_set" value="2" tags="perkBoomstick"/>
+        <passive_effect name="WeaponHandling" operation="base_set" value="1.7" tags="perkBoomstick"/>
+
+        <passive_effect name="DegradationMax" operation="base_set" value="200,400" tier="1,6" tags="perkBoomstick"/>
+        <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkBoomstick"/>
+        <display_value name="dStatStunEffect" value="4"/>
+        <triggered_effect trigger="onSelfHoldingItemCreated" action="AttachPrefabToHeldItem" prefab="#@modfolder:Resources/VanillaUpdetail.unity3d?CzHammerJunkRail.Prefab" parent_transform="TopRailTarget"/>
+        <triggered_effect trigger="onSelfHoldingItemCreated" action="SetTransformActive" active="true" parent_transform="#HeldItemRoot" transform_path="AimRefGroupIron"/>
+      </effect_group>
+    </item>
+    
+  </append>
+  
+</configs>

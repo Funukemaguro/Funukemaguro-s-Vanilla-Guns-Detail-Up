@@ -1,0 +1,430 @@
+<configs>
+  <append xpath="/Sounds">
+    <SoundDataNode name="FNK_Origin12_Fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="108" time="2.8" muffled_when_crouched="0.8" heat_map_strength="1.4" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?FO12Fire"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="60"/>
+      <MaxVoicesPerEntity value="30"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+    
+    <SoundDataNode name="FNK_Origin12_Suppressed">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="80" time="2.3" muffled_when_crouched="0.8" heat_map_strength="1.0" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?FO12Suppressed"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="60"/>
+      <MaxVoicesPerEntity value="30"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+    
+    <SoundDataNode name="FNK_44_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="62" time="2" muffled_when_crouched="0.8" heat_map_strength="0.75" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?44_Fire1.wav"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?44_Fire2.wav"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?44_Fire3.wav"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="30"/>
+      <MaxVoicesPerEntity value="12"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_M9A1_Fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="52" time="2" muffled_when_crouched="0.8" heat_map_strength="0.65" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Beretta_M9FS-1.wav"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Beretta_M9FS-2.wav"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Beretta_M9FS-3.wav"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="30"/>
+      <MaxVoicesPerEntity value="20"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+    <SoundDataNode name="FNK_SC_Fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="52" time="2" muffled_when_crouched="0.8" heat_map_strength="0.65" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SCFire.wav"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SCFire2.wav"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="30"/>
+      <MaxVoicesPerEntity value="20"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+    <SoundDataNode name="FNK_M9A1_s_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="17" time="2" muffled_when_crouched="0.8" heat_map_strength="0.4" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Beretta_M9FS-Sil1.wav"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Beretta_M9FS-Sil2.wav"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Beretta_M9FS-Sil3.wav"/>
+      <LocalCrouchVolumeScale value="0.5"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="30"/>
+      <MaxVoicesPerEntity value="10"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+    
+    <SoundDataNode name="FNK_DBS_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="81" time="2" muffled_when_crouched="0.8" heat_map_strength="1.0" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?DoubleBarrel_Fire.wav"/>
+      
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="20"/>
+      <MaxVoicesPerEntity value="6"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_DBS_Suppressed">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="61" time="2" muffled_when_crouched="0.8" heat_map_strength="0.6" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?DoubleBarrel_Fire_Sup.wav"/>
+
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="20"/>
+      <MaxVoicesPerEntity value="6"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_Deagle_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="52" time="2" muffled_when_crouched="0.8" heat_map_strength="0.65" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?DesertEagle-1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?DesertEagle-2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?DesertEagle-3"/>
+   
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="30"/>
+      <MaxVoicesPerEntity value="20"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_Deagle_s_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="38" time="2" muffled_when_crouched="0.8" heat_map_strength="0.5" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?DEFireSupp1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?DEFireSupp2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?DEFireSupp3"/>
+
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="20"/>
+      <MaxVoicesPerEntity value="20"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+    
+    <SoundDataNode name="FNK_TacAR_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="108" time="2" muffled_when_crouched="0.8" heat_map_strength="0.9" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M4_semi"/>
+      
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="60"/>
+      <MaxVoicesPerEntity value="60"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+    <SoundDataNode name="FNK_TacAR_s_fire"> <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/> <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+    <Noise ID="0" noise="43" time="2" muffled_when_crouched="0.8" heat_map_strength="0.65" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M4_semi_suppressed"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="60"/>
+      <MaxVoicesPerEntity value="60"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+    
+    <SoundDataNode name="FNK_SVD_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="108" time="2" muffled_when_crouched="0.8" heat_map_strength="0.9" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_3"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_4"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_5"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_6"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="60"/>
+      <MaxVoicesPerEntity value="60"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_SVD_s_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="34" time="2" muffled_when_crouched="0.8" heat_map_strength="0.65" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_Suppressed_1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_Suppressed_2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_Suppressed_3"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_Suppressed_4"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_Suppressed_5"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?SVD_Fire_Suppressed_6"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="60"/>
+      <MaxVoicesPerEntity value="60"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_MP5_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="54" time="2" muffled_when_crouched="0.8" heat_map_strength="0.65" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?WPN_MP5_Fire_01"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?WPN_MP5_Fire_02"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?WPN_MP5_Fire_03"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="30"/>
+      <MaxVoicesPerEntity value="60"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+    
+    <SoundDataNode name="FNK_MP5_s_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="43" time="2" muffled_when_crouched="0.8" heat_map_strength="0.4" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?WPN_MP5_Fire_Sup_01"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?WPN_MP5_Fire_Sup_02"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?WPN_MP5_Fire_Sup_03"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="30"/>
+      <MaxVoicesPerEntity value="60"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_AKM_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="108" time="2" muffled_when_crouched="0.8" heat_map_strength="0.9" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?akm_Fire"/>
+      
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="60"/>
+      <MaxVoicesPerEntity value="60"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_AKM_s_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="43" time="2" muffled_when_crouched="0.8" heat_map_strength="0.65" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?akm_fire_silenced"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="60"/>
+      <MaxVoicesPerEntity value="60"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_M60E4_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="54" time="2" muffled_when_crouched="0.8" heat_map_strength="0.9" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?m60Fire"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="30"/>
+      <MaxVoicesPerEntity value="60"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_M60E4_s_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="47" time="2" muffled_when_crouched="0.8" heat_map_strength="0.65" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?m60Fire_sp"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="30"/>
+      <MaxVoicesPerEntity value="60"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_Marlin308_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="62" time="2" muffled_when_crouched="0.8" heat_map_strength="0.75" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?ExteriorFire1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?ExteriorFire2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?ExteriorFire3"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?ExteriorFire4"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="30"/>
+      <MaxVoicesPerEntity value="20"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_Marlin308_s_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="34" time="2" muffled_when_crouched="0.8" heat_map_strength="0.65" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?ExteriorFireS1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?ExteriorFireS2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?ExteriorFireS3"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?ExteriorFireS4"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="60"/>
+      <MaxVoicesPerEntity value="30"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_M590_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="81" time="2" muffled_when_crouched="0.8" heat_map_strength="1.0" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Ext1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Ext2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Ext3"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Ext4"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Ext5"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Ext6"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="20"/>
+      <MaxVoicesPerEntity value="20"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_M590_s_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="38" time="2" muffled_when_crouched="0.8" heat_map_strength="0.8" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Sup1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Sup2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Sup3"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Sup4"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Sup5"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?M590_fire_Sup6"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="20"/>
+      <MaxVoicesPerEntity value="20"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_M700_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>FireCal308_
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="108" time="2" muffled_when_crouched="0.8" heat_map_strength="0.9" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?FireCal308_0"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?FireCal308_1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?FireCal308_2"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="20"/>
+      <MaxVoicesPerEntity value="10"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+    <SoundDataNode name="FNK_M700_s_fire">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <Noise ID="0" noise="34" time="2" muffled_when_crouched="0.8" heat_map_strength="0.65" heat_map_time="180"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?FireSilencedCal308_1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?FireSilencedCal308_2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?FireSilencedCal308_3"/>
+      <LocalCrouchVolumeScale value="1"/>
+      <CrouchNoiseScale value="1"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="20"/>
+      <MaxVoicesPerEntity value="10"/>
+      <MaxRepeatRate value="0.001"/>
+    </SoundDataNode>
+
+
+    <SoundDataNode name="MeleeBashMediumGunHit">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_Melee.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Bash_GunMedium_Hit11"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Bash_GunMedium_Hit2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Bash_GunMedium_Hit3"/>
+      <LocalCrouchVolumeScale value="0.25"/>
+      <CrouchNoiseScale value="0.05"/>
+      <NoiseScale value=".15"/>
+      <MaxVoices value="3"/>
+      <MaxRepeatRate value="0.01"/>
+    </SoundDataNode>
+    
+    <SoundDataNode name="MeleeBashSmallGunHit">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_Melee.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Bash_GunSmall_Hit1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Bash_GunSmall_Hit2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Bash_GunSmall_Hit3"/>
+      <LocalCrouchVolumeScale value="0.25"/>
+      <CrouchNoiseScale value="0.05"/>
+      <NoiseScale value=".15"/>
+      <MaxVoices value="3"/>
+      <MaxRepeatRate value="0.01"/>
+    </SoundDataNode>
+    <SoundDataNode name="SelectorSwitching">
+      <AudioSource name="@:Sounds/Prefabs/AudioSource_UseAction.prefab"/>
+      <NetworkAudioSource name="@:Sounds/Prefabs/AudioSource_WeaponFire_Network.prefab"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Selecter1"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Selecter2"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Selecter3"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Selecter4"/>
+      <AudioClip ClipName="#@modfolder:Resources/VanillaUpdetail.unity3d?Selecter5"/>
+      <LocalCrouchVolumeScale value="1.0"/>
+      <CrouchNoiseScale value="0.5"/>
+      <NoiseScale value="1"/>
+      <MaxVoices value="5"/>
+      <MaxEntities name="3"/>
+      <MaxRepeatRate value="0.01"/>
+    </SoundDataNode>
+    
+  </append>
+</configs>
